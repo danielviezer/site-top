@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { 
@@ -169,6 +170,17 @@ export function ResultsSection({ score, onRetry, onNavigate }: ResultsSectionPro
               <span className="text-4xl font-bold">{animatedScore}</span>
               <span className="text-sm text-muted-foreground">de 20</span>
             </div>
+          </div>
+
+          {/* Logo */}
+          <div className="mb-4">
+            <Image
+              src="/placeholder-logo.svg"
+              alt="Ecologia Turbinada"
+              width={64}
+              height={64}
+              className="mx-auto rounded-xl"
+            />
           </div>
 
           {/* Performance Badge */}
