@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
@@ -37,7 +38,14 @@ export function HomeScreen({ progress, onNavigate }: HomeScreenProps) {
         
         <div className="relative mx-auto max-w-lg text-center">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-primary/20 px-4 py-2 text-sm font-medium text-primary">
-            <Leaf className="h-4 w-4" />
+            <Image
+              src="/placeholder-logo.svg"
+              alt="Ecologia Turbinada logo"
+              width={20}
+              height={20}
+              className="h-5 w-5"
+              priority
+            />
             <span>Biologia - Ecologia</span>
           </div>
           
@@ -126,7 +134,13 @@ export function HomeScreen({ progress, onNavigate }: HomeScreenProps) {
           <Card className="bg-accent/10 border-accent/20 p-4">
             <div className="flex items-start gap-3">
               <div className="rounded-lg bg-accent/20 p-2">
-                <Sparkles className="h-5 w-5 text-accent" />
+                <Image
+                  src="/placeholder-logo.png"
+                  alt="Dica de estudo"
+                  width={20}
+                  height={20}
+                  className="h-5 w-5"
+                />
               </div>
               <div>
                 <p className="text-sm font-medium text-foreground">Dica de Estudo</p>

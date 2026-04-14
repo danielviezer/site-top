@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
@@ -105,10 +106,19 @@ export function StudySection({ progress, updateProgress }: StudySectionProps) {
       <div className="px-4 sm:px-6 pb-6">
         <div className="mx-auto max-w-2xl">
           <Card className="bg-primary/10 border-primary/20 p-5">
-            <h3 className="font-semibold text-primary mb-3 flex items-center gap-2">
-              <Lightbulb className="h-5 w-5" />
-              Resumao Final - Fala em voz alta!
-            </h3>
+            <div className="flex items-center gap-3 mb-3">
+              <Image
+                src="/placeholder.svg"
+                alt="Resumo de ecologia"
+                width={48}
+                height={48}
+                className="rounded-lg"
+              />
+              <h3 className="font-semibold text-primary flex items-center gap-2">
+                <Lightbulb className="h-5 w-5" />
+                Resumao Final - Fala em voz alta!
+              </h3>
+            </div>
             <ul className="space-y-2 text-sm text-foreground">
               <li>• Ecologia = relacao dos seres vivos com o ambiente</li>
               <li>• Cadeia = sequencia alimentar</li>
